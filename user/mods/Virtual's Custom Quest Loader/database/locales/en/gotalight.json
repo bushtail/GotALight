@@ -1,0 +1,16 @@
+{
+	"689e89d6516f67670908757a name": "Got a Light?",
+	"689e89d6516f67670908757a description": "You're back, good. I've gotten further with the wiring, but halfway through my work my lighter ran out of butane. Get me a bunch of lighters, matches... If it can start a flame, bring it to me. Lets say... 10 of each. You're a life saver.",
+	"689e89d6516f67670908757a changeQuestMessageText": "If you can see this, my quest isn't working properly.",
+	"689e89d6516f67670908757a completePlayerMessage": "Bring them to me. Yeah, everything seems to be in working order. Thanks, friend.",
+	"689e89d6516f67670908757b": "Find Zibbo lighter in raid",
+	"689e89d6516f676709087580": "Hand over the items",
+	"689e89d6516f67670908757c": "Find Crickent lighter in raid",
+	"689e89d6516f676709087581": "Hand over the items",
+	"689e89d6516f67670908757d": "Find SurvL Survivor Lighter in raid",
+	"689e89d6516f676709087582": "Hand over the items",
+	"689e89d6516f67670908757e": "Find Hunting matches in raid",
+	"689e89d6516f676709087583": "Hand over the items",
+	"689e89d6516f67670908757f": "Find Classic matches in raid",
+	"689e89d6516f676709087584": "Hand over the items"
+}

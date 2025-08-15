@@ -1,0 +1,293 @@
+{
+    "689e89d6516f67670908757a": {
+        "QuestName": "Got a Light?",
+        "_id": "689e89d6516f67670908757a",
+        "acceptPlayerMessage": "689e89d6516f67670908757a acceptPlayerMessage",
+        "canShowNotificationsInGame": true,
+        "changeQuestMessageText": "689e89d6516f67670908757a changeQuestMessageText",
+        "completePlayerMessage": "689e89d6516f67670908757a completePlayerMessage",
+        "conditions": {
+            "AvailableForFinish": [
+                {
+                    "conditionType": "FindItem",
+                    "countInRaid": false,
+                    "dogtagLevel": 0,
+                    "dynamicLocale": false,
+                    "globalQuestCounterId": "",
+                    "id": "689e89d6516f67670908757b",
+                    "index": 0,
+                    "isEncoded": false,
+                    "maxDurability": 100,
+                    "minDurability": 0,
+                    "onlyFoundInRaid": true,
+                    "parentId": "",
+                    "target": [
+                        "56742c2e4bdc2d95058b456d"
+                    ],
+                    "value": 10,
+                    "visibilityConditions": []
+                },
+                {
+                    "conditionType": "HandoverItem",
+                    "countInRaid": false,
+                    "dogtagLevel": 0,
+                    "dynamicLocale": false,
+                    "globalQuestCounterId": "",
+                    "id": "689e89d6516f676709087580",
+                    "index": 0,
+                    "isEncoded": false,
+                    "maxDurability": 100,
+                    "minDurability": 0,
+                    "onlyFoundInRaid": true,
+                    "parentId": "",
+                    "target": [
+                        "56742c2e4bdc2d95058b456d"
+                    ],
+                    "value": 10,
+                    "visibilityConditions": []
+                },
+                {
+                    "conditionType": "FindItem",
+                    "countInRaid": false,
+                    "dogtagLevel": 0,
+                    "dynamicLocale": false,
+                    "globalQuestCounterId": "",
+                    "id": "689e89d6516f67670908757c",
+                    "index": 0,
+                    "isEncoded": false,
+                    "maxDurability": 100,
+                    "minDurability": 0,
+                    "onlyFoundInRaid": true,
+                    "parentId": "",
+                    "target": [
+                        "56742c284bdc2d98058b456d"
+                    ],
+                    "value": 10,
+                    "visibilityConditions": []
+                },
+                {
+                    "conditionType": "HandoverItem",
+                    "countInRaid": false,
+                    "dogtagLevel": 0,
+                    "dynamicLocale": false,
+                    "globalQuestCounterId": "",
+                    "id": "689e89d6516f676709087581",
+                    "index": 0,
+                    "isEncoded": false,
+                    "maxDurability": 100,
+                    "minDurability": 0,
+                    "onlyFoundInRaid": true,
+                    "parentId": "",
+                    "target": [
+                        "56742c284bdc2d98058b456d"
+                    ],
+                    "value": 10,
+                    "visibilityConditions": []
+                },
+                {
+                    "conditionType": "FindItem",
+                    "countInRaid": false,
+                    "dogtagLevel": 0,
+                    "dynamicLocale": false,
+                    "globalQuestCounterId": "",
+                    "id": "689e89d6516f67670908757d",
+                    "index": 0,
+                    "isEncoded": false,
+                    "maxDurability": 100,
+                    "minDurability": 0,
+                    "onlyFoundInRaid": true,
+                    "parentId": "",
+                    "target": [
+                        "5e2af37686f774755a234b65"
+                    ],
+                    "value": 10,
+                    "visibilityConditions": []
+                },
+                {
+                    "conditionType": "HandoverItem",
+                    "countInRaid": false,
+                    "dogtagLevel": 0,
+                    "dynamicLocale": false,
+                    "globalQuestCounterId": "",
+                    "id": "689e89d6516f676709087582",
+                    "index": 0,
+                    "isEncoded": false,
+                    "maxDurability": 100,
+                    "minDurability": 0,
+                    "onlyFoundInRaid": true,
+                    "parentId": "",
+                    "target": [
+                        "5e2af37686f774755a234b65"
+                    ],
+                    "value": 10,
+                    "visibilityConditions": []
+                },
+                {
+                    "conditionType": "FindItem",
+                    "countInRaid": false,
+                    "dogtagLevel": 0,
+                    "dynamicLocale": false,
+                    "globalQuestCounterId": "",
+                    "id": "689e89d6516f67670908757e",
+                    "index": 0,
+                    "isEncoded": false,
+                    "maxDurability": 100,
+                    "minDurability": 0,
+                    "onlyFoundInRaid": true,
+                    "parentId": "",
+                    "target": [
+                        "5e2af2bc86f7746d3f3c33fc"
+                    ],
+                    "value": 10,
+                    "visibilityConditions": []
+                },
+                {
+                    "conditionType": "HandoverItem",
+                    "countInRaid": false,
+                    "dogtagLevel": 0,
+                    "dynamicLocale": false,
+                    "globalQuestCounterId": "",
+                    "id": "689e89d6516f676709087583",
+                    "index": 0,
+                    "isEncoded": false,
+                    "maxDurability": 100,
+                    "minDurability": 0,
+                    "onlyFoundInRaid": true,
+                    "parentId": "",
+                    "target": [
+                        "5e2af2bc86f7746d3f3c33fc"
+                    ],
+                    "value": 10,
+                    "visibilityConditions": []
+                },
+                {
+                    "conditionType": "FindItem",
+                    "countInRaid": false,
+                    "dogtagLevel": 0,
+                    "dynamicLocale": false,
+                    "globalQuestCounterId": "",
+                    "id": "689e89d6516f67670908757f",
+                    "index": 0,
+                    "isEncoded": false,
+                    "maxDurability": 100,
+                    "minDurability": 0,
+                    "onlyFoundInRaid": true,
+                    "parentId": "",
+                    "target": [
+                        "57347b8b24597737dd42e192"
+                    ],
+                    "value": 10,
+                    "visibilityConditions": []
+                },
+                {
+                    "conditionType": "HandoverItem",
+                    "countInRaid": false,
+                    "dogtagLevel": 0,
+                    "dynamicLocale": false,
+                    "globalQuestCounterId": "",
+                    "id": "689e89d6516f676709087584",
+                    "index": 0,
+                    "isEncoded": false,
+                    "maxDurability": 100,
+                    "minDurability": 0,
+                    "onlyFoundInRaid": true,
+                    "parentId": "",
+                    "target": [
+                        "57347b8b24597737dd42e192"
+                    ],
+                    "value": 10,
+                    "visibilityConditions": []
+                }
+            ],
+            "AvailableForStart": [
+                {
+                    "availableAfter": 0,
+                    "conditionType": "Quest",
+                    "dynamicLocale": false,
+                    "globalQuestCounterId": "",
+                    "id": "689e89d6516f676709087585",
+                    "index": 1,
+                    "parentId": "",
+                    "status": [
+                        4
+                    ],
+                    "target": "5ac3475486f7741d6224abd3",
+                    "visibilityConditions": []
+                }
+            ],
+            "Fail": []
+        },
+        "declinePlayerMessage": "689e89d6516f67670908757a declinePlayerMessage",
+        "description": "689e89d6516f67670908757a description",
+        "failMessageText": "689e89d6516f67670908757a failMessageText",
+        "image": "/files/quest/icon/got_a_light.png",
+        "instantComplete": false,
+        "isKey": false,
+        "location": "any",
+        "name": "689e89d6516f67670908757a name",
+        "note": "689e89d6516f67670908757a note",
+        "restartable": false,
+        "rewards": {
+            "Fail": [],
+            "Started": [],
+            "Success": [
+                {
+                    "id": "689e89d6516f676709087586",
+                    "index": 0,
+                    "type": "Experience",
+                    "value": 1000
+                },
+                {
+                    "id": "689e89d6516f676709087587",
+                    "index": 1,
+                    "type": "Item",
+                    "target": "689e89d6516f676709087588",
+                    "value": 1200,
+                    "items": [
+                        {
+                            "_id": "689e89d6516f676709087588",
+                            "_tpl": "5696686a4bdc2da3298b456a",
+                            "upd": {
+                                "StackObjectsCount": 1200
+                            }
+                        }
+                    ]
+                },
+                {
+                    "id": "689e89d6516f67670908758a",
+                    "index": 2,
+                    "type": "Item",
+                    "value": 5,
+                    "target": "689e89d6516f676709087589",
+                    "findInRaid": true,
+                    "items": [
+                        {
+                            "_id": "689e89d6516f676709087589",
+                            "_tpl": "6570264d1419851aef03e736",
+                            "upd": {
+                                "SpawnedInSession": true,
+                                "StackObjectsCount": 1
+                            }
+                        },
+                        {
+                            "_id": "689e89d6516f67670908758b",
+                            "_tpl": "54527a984bdc2d4e668b4567",
+                            "parentId": "689e89d6516f676709087589",
+                            "slotId": "cartridges",
+                            "upd": {
+                                "SpawnedInSession": true,
+                                "StackObjectsCount": 100
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "secretQuest": false,
+        "side": "Pmc",
+        "startedMessageText": "689e89d6516f67670908757a startedMessageText",
+        "successMessageText": "689e89d6516f67670908757a successMessageText",
+        "traderId": "5a7c2eca46aef81a7ca2145d",
+        "type": "PickUp"
+    }
+}
